@@ -9,11 +9,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.97%",
-    "uptimeYear": "99.95%",
+    "uptimeYear": "99.96%",
     "time": 155,
-    "timeDay": 107,
-    "timeWeek": 107,
-    "timeMonth": 155,
+    "timeDay": 153,
+    "timeWeek": 117,
+    "timeMonth": 117,
     "timeYear": 141,
     "dailyMinutesDown": {
       "2026-04-12": 33,
@@ -33,7 +33,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/i.darius.lol.ico",
     "slug": "cdn",
     "status": "down",
-    "uptime": "21.63%",
+    "uptime": "21.62%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -44,7 +44,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 2,
+      "2026-12-24": 2,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -407,8 +408,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -417,16 +417,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/darius.lol.ico",
     "slug": "imgen",
     "status": "up",
-    "uptime": "95.08%",
+    "uptime": "95.09%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1426,
-    "timeDay": 1578,
-    "timeWeek": 1401,
-    "timeMonth": 1610,
-    "timeYear": 1351,
+    "time": 1425,
+    "timeDay": 1204,
+    "timeWeek": 1456,
+    "timeMonth": 1584,
+    "timeYear": 1350,
     "dailyMinutesDown": {}
   }
 ]
